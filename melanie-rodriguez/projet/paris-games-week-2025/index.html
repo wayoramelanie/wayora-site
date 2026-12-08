@@ -93,8 +93,9 @@ footer{padding:28px 0;font-size:13px;color:#6b5a48;display:flex;justify-content:
 .cols2{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:30px}
 .rows div{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:14px 0;border-top:1px solid #cdbfa8}
 .rows b{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:20px}
+section.s.navy{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 @media(max-width:860px){.abt{grid-template-columns:1fr;gap:34px}.portrait{max-width:240px}.grid3,.cards,.steps,.gal{grid-template-columns:1fr 1fr}.pole,.pj,.cols2{grid-template-columns:1fr}.rows div{grid-template-columns:1fr;gap:2px}}
-@media(max-width:560px){.steps[style]{grid-template-columns:1fr!important}.grid3,.cards,.steps,.gal{grid-template-columns:1fr}.btn.ghost{margin-left:0;margin-top:12px}nav.m{gap:14px}}
+@media(max-width:560px){.steps[style]{grid-template-columns:1fr!important}.grid3,.cards,.steps,.gal{grid-template-columns:1fr}.btn.ghost{margin-left:0;margin-top:12px}nav.m{gap:14px;justify-content:center}}
 main p:not(.tag):not(.eyebrow):not(.mail):not(.tg):not(.crumb),.rolebox li,.pole li,.rows span{text-align:justify;text-justify:inter-word;hyphens:none;-webkit-hyphens:none}
 .cta p,.hero p.lede{text-align:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
